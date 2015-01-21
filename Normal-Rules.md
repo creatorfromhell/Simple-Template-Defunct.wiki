@@ -7,7 +7,7 @@ Normal rules are used to reference a value in the rules variable passed to the S
 ## Details
 _Please note this rule cannot be escaped._
 ### Format
-The function rule can take an unlimited amount of parameters, which reference an index from from rules array.
+Normal rules can take an unlimited amount of parameters, which reference an index from from rules array.
 
 **Notes:**
 _If the value you're trying to reference doesn't exist in the rules array Simple Template returns the rule itself._
@@ -67,3 +67,6 @@ The resulting HTML from the above code:
 			{ a->non->working->rule->example }
 		</body>
 	</html>
+
+## Notes
+Normal rules that reference an [[Include Rule]] will return the parsed template.
