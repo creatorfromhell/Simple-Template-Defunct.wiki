@@ -69,4 +69,4 @@ The resulting HTML from the above code:
 	</html>
 
 ## Notes
-Normal rules that reference an [[Include Rule]] will return the parsed template.
+Include rules can be passed through normal rules.
