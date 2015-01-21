@@ -45,3 +45,6 @@ The output when you visit index.php:
 			Hello World!
 		</body>
 	</html>
+
+# Advancing Usage
+Now that you understand the basics of using Simple Template you may further your usage by reading about Simple Template [[Rules]].
