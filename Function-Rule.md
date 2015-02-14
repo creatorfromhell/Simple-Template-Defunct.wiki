@@ -2,7 +2,7 @@
 _Used to call functions from within a template file._
 
 ## About
-The special "function" rule is used to call PHP functions from within a template(.tpl) file. This could be used to add security checks to different pages without needing doing so on the back-end.
+The special "function" rule is used to call PHP functions from within a template(.tpl) file. This could be used to add security checks to different pages without needing to constantly check on the back-end.
 
 ## Details
 _Please note this rule can be escaped by being prefixed with an ampersand(&) character._
@@ -62,6 +62,6 @@ The resulting HTML from the above code:
 		</body>
 	</html>
 ## Extra Information
-If the called function outputs anything via echo, var_dump, etc it will come before any HTML due.
+If the called function outputs anything via echo, var_dump, etc it will be outputted before any HTML.
 
 Called functions do not have to return anything at all.
